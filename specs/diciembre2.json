@@ -1,0 +1,371 @@
+{
+ "reel26_pagas": {
+  "voice": 28.64,
+  "seg": [
+   "¿Cobras en doce o en catorce pagas? Mucha gente cree que con catorce gana más. No es así.",
+   "Con un sueldo bruto de veintiún mil euros al año, en catorce pagas son mil quinientos euros brutos al mes. En doce pagas, mil setecientos cincuenta.",
+   "Al año cobras exactamente lo mismo. Lo único que cambia es cuándo llega el dinero.",
+   "Si cobras paga extra, decide antes de que llegue a qué la vas a destinar. Envíaselo a quien ya se la ha gastado."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "¿12 o 14 pagas?",
+    "note": "14 > 12 ?",
+    "hi": "¿cuál cobra más?",
+    "stamp": "paga extra"
+   },
+   {
+    "t": "bars",
+    "head": "21.000 € brutos al año",
+    "items": [
+     [
+      "En 14 pagas, al mes",
+      1500
+     ],
+     [
+      "En 12 pagas, al mes",
+      1750
+     ]
+    ],
+    "foot": "Ejemplo con importes brutos; el neto depende de tu IRPF y de las cotizaciones."
+   },
+   {
+    "t": "two",
+    "a": [
+     "Al año,",
+     "lo mismo."
+    ],
+    "b": [
+     "Cambia",
+     "cuándo llega."
+    ],
+    "hi": "21.000 € en los dos casos."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Decide antes"
+    ],
+    "b": [
+     "a qué destinas",
+     "tu paga extra."
+    ],
+    "cta": "Envíaselo a quien ya se la ha gastado"
+   }
+  ]
+ },
+ "reel27_suscripciones": {
+  "voice": 21.92,
+  "seg": [
+   "Doce euros al mes no parecen nada. Pero ¿cuántas suscripciones tienes?",
+   "Con tres suscripciones de doce euros son treinta y seis euros al mes. Cuatrocientos treinta y dos euros al año.",
+   "Y muchas veces pagamos alguna que ya ni usamos.",
+   "Antes de que acabe el año, revisa el extracto del banco y da de baja lo que no uses. Envíaselo a quien paga plataformas que no ve."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "Suscripciones",
+    "note": "12 €/mes",
+    "hi": "¿cuántas tienes?",
+    "stamp": "gastos fijos"
+   },
+   {
+    "t": "bars",
+    "head": "3 suscripciones de 12 €",
+    "items": [
+     [
+      "Al mes",
+      36
+     ],
+     [
+      "Al año",
+      432
+     ]
+    ],
+    "foot": "Ejemplo orientativo con 3 suscripciones de 12 € al mes."
+   },
+   {
+    "t": "two",
+    "a": [
+     "¿Pagas alguna"
+    ],
+    "b": [
+     "que ya",
+     "no usas?"
+    ],
+    "hi": "Revisa tu extracto."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Revisa"
+    ],
+    "b": [
+     "y da de baja",
+     "lo que no uses."
+    ],
+    "cta": "Envíaselo a quien paga plataformas que no ve"
+   }
+  ]
+ },
+ "reel28_tetoca": {
+  "voice": 26.48,
+  "seg": [
+   "¿Te ha tocado la lotería? Primero, respira.",
+   "Los premios de hasta cuarenta mil euros por décimo no pagan impuestos. Lo que pase de ahí paga un veinte por ciento: de un Gordo de cuatrocientos mil euros te quedan trescientos veintiocho mil.",
+   "Antes de gastar nada: aparta un colchón, liquida las deudas caras y date tiempo para decidir.",
+   "Un premio no es para gastarlo en un mes. Envíaselo a quien hoy está pegado a la tele."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "¿Te ha tocado?",
+    "note": "respira",
+    "hi": "antes de gastar nada",
+    "stamp": "lotería de Navidad"
+   },
+   {
+    "t": "bars",
+    "head": "El Gordo, por décimo",
+    "items": [
+     [
+      "Premio",
+      400000
+     ],
+     [
+      "Lo que cobras",
+      328000
+     ]
+    ],
+    "foot": "Agencia Tributaria: premios exentos hasta 40.000 € por décimo; retención del 20 % sobre el exceso."
+   },
+   {
+    "t": "two",
+    "a": [
+     "Colchón,",
+     "deudas caras"
+    ],
+    "b": [
+     "y tiempo",
+     "para decidir."
+    ],
+    "hi": "Sin prisas."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Un premio"
+    ],
+    "b": [
+     "no es para",
+     "un mes."
+    ],
+    "cta": "Envíaselo a quien hoy está pegado a la tele"
+   }
+  ]
+ },
+ "reel29_cuestaenero": {
+  "voice": 19.28,
+  "seg": [
+   "La cuesta de enero empieza en diciembre.",
+   "Si en Navidad pagas los regalos y las cenas a plazos con la tarjeta, enero arranca con una deuda antes de haber cobrado.",
+   "Pon un tope a lo que vas a gastar estas fiestas y paga al contado lo que puedas.",
+   "Así enero se queda en enero. Envíaselo a quien ya teme la cuesta de enero."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "La cuesta de enero",
+    "note": "enero",
+    "hi": "empieza en diciembre",
+    "stamp": "Navidad"
+   },
+   {
+    "t": "two",
+    "a": [
+     "Navidad",
+     "a plazos…"
+    ],
+    "b": [
+     "enero",
+     "con deuda."
+    ],
+    "hi": "Antes de haber cobrado."
+   },
+   {
+    "t": "two",
+    "a": [
+     "Pon un tope"
+    ],
+    "b": [
+     "y paga",
+     "al contado."
+    ],
+    "hi": "Lo que puedas."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Que enero"
+    ],
+    "b": [
+     "se quede",
+     "en enero."
+    ],
+    "cta": "Envíaselo a quien ya teme la cuesta de enero"
+   }
+  ]
+ },
+ "reel30_balance": {
+  "voice": 22.88,
+  "seg": [
+   "Antes de que acabe el año, haz tres cuentas.",
+   "Cuánto has ingresado. Cuánto has gastado. Y cuánto has conseguido ahorrar.",
+   "Si ingresas veinte mil euros y ahorras dos mil, tu tasa de ahorro es del diez por ciento. Ese es el número que quieres mejorar el año que viene.",
+   "Lo que no se mide no se mejora. Envíaselo a quien no sabe cuánto ha ahorrado este año."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "Antes de fin de año",
+    "note": "3 cuentas",
+    "hi": "haz estas cuentas",
+    "stamp": "balance anual"
+   },
+   {
+    "t": "two",
+    "a": [
+     "Ingresos.",
+     "Gastos."
+    ],
+    "b": [
+     "Y lo que",
+     "has ahorrado."
+    ],
+    "hi": "Tres números."
+   },
+   {
+    "t": "count",
+    "head": "2.000 € ahorrados de 20.000 €",
+    "sub": "tu tasa de ahorro",
+    "to": 10,
+    "dec": 0,
+    "unit": " %",
+    "foot": "Tasa de ahorro = lo que ahorras ÷ lo que ingresas. Ejemplo orientativo."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Lo que no se mide"
+    ],
+    "b": [
+     "no se",
+     "mejora."
+    ],
+    "cta": "Envíaselo a quien no sabe cuánto ha ahorrado"
+   }
+  ]
+ },
+ "reel31_propositos": {
+  "voice": 23.2,
+  "seg": [
+   "Tres propósitos financieros para el año que viene que sí puedes cumplir.",
+   "Uno: apartar un porcentaje de tu sueldo el día que cobras. Dos: tener un colchón para imprevistos.",
+   "Tres: aprender una cosa nueva sobre dinero cada mes. Pequeños, concretos y medibles.",
+   "Guárdalo para revisarlo en enero. Envíaselo a quien hace propósitos que nunca cumple."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "Propósitos 2027",
+    "note": "3",
+    "hi": "que sí puedes cumplir",
+    "stamp": "año nuevo"
+   },
+   {
+    "t": "two",
+    "a": [
+     "1. Págate primero."
+    ],
+    "b": [
+     "2. Ten un",
+     "colchón."
+    ],
+    "hi": "Concretos y medibles."
+   },
+   {
+    "t": "two",
+    "a": [
+     "3. Aprende algo"
+    ],
+    "b": [
+     "de dinero",
+     "cada mes."
+    ],
+    "hi": "Pequeños pasos."
+   },
+   {
+    "t": "end",
+    "a": [
+     "Guárdalo"
+    ],
+    "b": [
+     "y revísalo",
+     "en enero."
+    ],
+    "cta": "Envíaselo a quien nunca cumple sus propósitos"
+   }
+  ]
+ },
+ "reel32_reto52": {
+  "voice": 25.84,
+  "seg": [
+   "Un reto para empezar el año: el de las cincuenta y dos semanas.",
+   "La primera semana ahorras un euro, la segunda dos, la tercera tres, y así hasta cincuenta y dos euros en la última semana.",
+   "Al final del año tendrás mil trescientos setenta y ocho euros, casi sin notarlo al principio.",
+   "Si te cuesta más a final de año, hazlo al revés: empieza por cincuenta y dos. Envíaselo a quien quiere ahorrar en dos mil veintisiete."
+  ],
+  "scenes": [
+   {
+    "t": "hook",
+    "top": "Reto de 52 semanas",
+    "note": "1 € → 52 €",
+    "hi": "para empezar el año",
+    "stamp": "reto 2027"
+   },
+   {
+    "t": "two",
+    "a": [
+     "Semana 1: 1 €"
+    ],
+    "b": [
+     "Semana 52:",
+     "52 €"
+    ],
+    "hi": "Un euro más cada semana."
+   },
+   {
+    "t": "count",
+    "head": "Ahorrado al final del año",
+    "sub": "con el reto de las 52 semanas",
+    "to": 1378,
+    "dec": 0,
+    "unit": " €",
+    "foot": "Suma de 1 € a 52 €: 1.378 €. Sin intereses."
+   },
+   {
+    "t": "end",
+    "a": [
+     "¿Te cuesta?"
+    ],
+    "b": [
+     "Empieza",
+     "por 52."
+    ],
+    "cta": "Envíaselo a quien quiere ahorrar en 2027"
+   }
+  ]
+ }
+}
